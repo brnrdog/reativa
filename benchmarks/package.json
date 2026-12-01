@@ -15,7 +15,7 @@
     "rescript-signals": "^3.2.0",
     "solid-js": "^1.9.15",
     "vite": "^8.3.4",
-    "vite-plugin-solid": "^2.11.14",
+    "vite-plugin-solid": "^2.11.17",
     "xote": "7.2.0"
   }
 }
